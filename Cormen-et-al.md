@@ -1,0 +1,1 @@
+# 1. The Role of Algorithms in Computing; Subtemas: 1.1 Algorithms y 1.2 Algorithms as a technology

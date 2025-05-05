@@ -13,3 +13,5 @@ Es util para establecer limites minimos de eficiencia
 
 Notacion Theta
 Considerar un promedio entre la cota superior e inferior
+
+## Regla del limite

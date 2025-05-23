@@ -15,3 +15,6 @@ Notacion Theta
 Considerar un promedio entre la cota superior e inferior
 
 ## Regla del limite
+
+## Ejemplo en clases
+![image](https://github.com/user-attachments/assets/61fcce07-cdaa-44d5-b2f9-4537d9974c6f)

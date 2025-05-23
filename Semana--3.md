@@ -1,5 +1,15 @@
 **Algoritmo: Multiplicación de Matrices**
 
+a[m][n]
+b[n][p]
+c[m][p]
+
+for i = 1 to i <= m
+for j = 1 to j <= p
+c[i, j] = 0
+for k = 1 to k <= n
+c[i, j] = c[i, j] + a[i, k] * b[k, j]
+
 **Matrices de Entrada:**
 * $A[2][2]$:
     ```

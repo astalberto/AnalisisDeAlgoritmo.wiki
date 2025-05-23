@@ -1,4 +1,11 @@
 # Algoritmia
+## Que son los algoritmos
+Los algoritmos son una serie de instrucciones que se ejecutan en orden con el objetivo de realizar una tarea
+![image](https://github.com/user-attachments/assets/70066021-ddec-4d1f-9ced-aad70cd6e245)
+El algoritmo tiene una entrada de valores, se procesan y salen los datos
+## Algoritmia
+Es la ciencia que estudia los algoritmos, permitiendo evaluar al algoritmo para elegir la solución mas adecuada para el problema a resolver
+La solución mas eficiente debe de ser rapido y usar la menor cantidad de recursos
 
 ## Notación
 

@@ -14,3 +14,34 @@ Sirven para determinan cotas asintoticas en algoritmos que presentan recursivida
                 n=0
 t(n)={t(n-1)+1  n>0
 
+## Estructuras de Control Fundamentales en Programación
+
+### 1. Secuencial
+Las instrucciones se ejecutan una tras otra en el orden en que están escritas. Es la forma básica de ejecución.
+
+### 2. Condicional (if, if-else, switch)
+Permite tomar decisiones: una parte del código se ejecuta solo si se cumple cierta condición.
+
+### 3. Repetitiva (bucles)
+Permite repetir un bloque de código varias veces:
+- **while**: repite mientras la condición sea verdadera.
+- **for**: repite un número determinado de veces.
+- **do-while**: similar a `while`, pero garantiza al menos una ejecución.
+
+### 4. Iterativa
+Se refiere al uso de bucles (for/while) para repetir acciones. Muy útil para recorrer estructuras como listas o arreglos.
+
+### 5. Llamadas Recursivas
+Una función se llama a sí misma para resolver un problema dividiéndolo en subproblemas más pequeños. Necesita una condición base para terminar.
+
+---
+
+## Notación Big O
+
+La **Notación Big O** describe cómo crece el tiempo de ejecución o el uso de memoria de un algoritmo en función del tamaño de entrada (`n`). Es fundamental para analizar y comparar la **eficiencia algorítmica**.
+
+- **O(1)**: tiempo constante.
+- **O(log n)**: tiempo logarítmico.
+- **O(n)**: tiempo lineal.
+- **O(n²)**: tiempo cuadrático.
+- **O(2ⁿ)**: tiempo exponencial.

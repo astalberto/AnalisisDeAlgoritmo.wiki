@@ -29,7 +29,7 @@ Ej: búsqueda lineal
 
 En la práctica sirve para comparar algoritmos que son malos en el peor caso pero buenos en promedio
 
-![image](https://github.com/user-attachments/assets/c6622716-c7d7-4c9d-9cb7-6c2dfa32e4dc)
+![image](https://github.com/user-attachments/assets/c6622716-c7d7-4c9d-9cb7-6c2dfa32e4dc) <br>
 Toma un sub-arreglo A[p...r] y lo divide en dos sub-arreglos temporales, L  y R
 
 Compara los elementos más pequeños de L y R y los coloca de forma ordenada de nuevo en el sub-arreglo original A[p...r]

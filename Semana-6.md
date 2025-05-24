@@ -45,3 +45,5 @@ La **Notación Big O** describe cómo crece el tiempo de ejecución o el uso de 
 - **O(n)**: tiempo lineal.
 - **O(n²)**: tiempo cuadrático.
 - **O(2ⁿ)**: tiempo exponencial.
+## Ejemplo en clases
+![Imagen de WhatsApp 2025-05-24 a las 15 46 41_edadc702](https://github.com/user-attachments/assets/319ce417-803f-4fd6-b12c-ff3328314663)

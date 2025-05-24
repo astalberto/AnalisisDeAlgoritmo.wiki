@@ -47,3 +47,23 @@ La **Notación Big O** describe cómo crece el tiempo de ejecución o el uso de 
 - **O(2ⁿ)**: tiempo exponencial.
 ## Ejemplo en clases
 ![Imagen de WhatsApp 2025-05-24 a las 15 46 41_edadc702](https://github.com/user-attachments/assets/319ce417-803f-4fd6-b12c-ff3328314663)
+
+## Obtenga el t(n) del siguiente algoritmo
+
+```pascal
+Procedure misterio(n: integer);
+Var
+  contador, i, j, k: integer;
+Begin
+  contador := 0;
+  
+  for i := 1 to n - 1 do
+    for j := i + 1 to n do
+      for k := 1 to j do
+        contador := contador + 1;
+
+End
+```
+
+![Imagen de WhatsApp 2025-05-24 a las 17 09 01_570a6ef4](https://github.com/user-attachments/assets/09dd18c6-86fc-4f87-9274-d040aef76cf5)
+![Imagen de WhatsApp 2025-05-24 a las 17 08 37_c9dfa60b](https://github.com/user-attachments/assets/466ed947-8cb2-4dca-bf80-03d268edabe8)

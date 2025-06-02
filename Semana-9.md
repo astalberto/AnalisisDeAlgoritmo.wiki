@@ -41,5 +41,7 @@ Determinan un valor a representar costo ponderacion o una distancia
 ## Algoritmo de kruskall 
 ofrece una solucion para hallar el arbol recubridor minimo de un grafo, el analisis pasa apor las aristas
 
-Funciona incorporando una a una las aristas de menos peso, tomando en cuenta que no formen ciclos las aristas que debemos incorporar es  n-1-
+Funciona incorporando una a una las aristas de menos peso, tomando en cuenta que no formen ciclos las aristas que debemos incorporar es  n-1
+
+
 

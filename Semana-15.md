@@ -16,10 +16,11 @@ Variabilidad, lo que varia es el comportamiento interno
 Su uso es para evaluar el comportamiento esperado con aleatoriedad
 
 CASOS
-Generacion de numeros pseudoaleatorios
+Generacion de numeros pseudoaleatorios // Son valores generados que simulan un comportamiento aleatorio
 Algoritmos proabilistas
 Algoritmos de montecarlo
 Algoritmos de las vegas
 
 Probabilidad
 
+Taller: Implementar 14/07/2025

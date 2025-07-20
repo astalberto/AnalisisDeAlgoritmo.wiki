@@ -1,13 +1,15 @@
 # Algoritmo de Prim
 
-(insertar foto 9/06/2025) del algoritmo
+<img width="1230" height="926" alt="image" src="https://github.com/user-attachments/assets/6695214e-d2c1-44c8-a28d-814c2e98b24c" />
 
-# Grafo dirigido 
-arco es un par ordenado de vertices v,w  v es la cola y w es la cabeza del arco
+# Grafo dirigido
 
-representacion por medio de listas enlazadas
-arreglos bidimencionales  el peso es el valor que almacena el arreglo
+Un arco es un par ordenado de vértices $(v, w)$, donde $v$ es la cola y $w$ es la cabeza del arco.
 
-# Algoritmo de Fijkstra (Foto D)
+**Representación:**
+* Por medio de listas enlazadas.
+* Arreglos bidimensionales (el peso es el valor que almacena el arreglo).
 
-q
+# Algoritmo de Fijkstra 
+<img width="1230" height="926" alt="image" src="https://github.com/user-attachments/assets/360b5095-19f4-4575-99f1-525a30b4ab0f" />
+

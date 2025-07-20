@@ -71,8 +71,8 @@ public class CongruenciaLineal {
     }
 }
 ```
-Responder:
-¿La distribución es aproximadamente uniforme?
-La distribución al ser aleatoria no es 100% uniforme pero no hay un rango de números donde hay muy pocos o uno donde hay demasiados a comparación 
-¿Qué efecto tiene cambiar la semilla?
+Responder:<br>
+¿La distribución es aproximadamente uniforme?<br>
+La distribución al ser aleatoria no es 100% uniforme pero no hay un rango de números donde hay muy pocos o uno donde hay demasiados a comparación <br><br>
+¿Qué efecto tiene cambiar la semilla?<br>
 Cambiar la semilla cambia los valores que el programa genera en el caso de cambiar la semilla de 1537 a 1522 veo que la distribución de números es mas uniforme de un promedio de 14-25 a un promedio de 18-21

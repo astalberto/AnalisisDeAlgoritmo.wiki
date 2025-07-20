@@ -2,8 +2,6 @@
 
 El problema se va dividiendo para encontrar una solución óptima.
 
-
-**Código del método secuencial (de la imagen):**
 ```java
 public static int Secuencial(int[] T, int x) {
     int Encontrado = -1;

@@ -138,7 +138,9 @@ public class AlgoritmoStrassen {
         return power;
     }
 }
-## Resultado Ejecucion
-<img width="431" height="322" alt="image" src="https://github.com/user-attachments/assets/0c3a9a16-cfbb-4dc3-8491-0453cbcf8d5b" />
-
 ```
+## Resultado Ejecucion
+
+<img width="431" height="322" alt="image" src="https://github.com/user-attachments/assets/ea6ace73-7764-4ddf-8d12-c83099b33617" />
+
+

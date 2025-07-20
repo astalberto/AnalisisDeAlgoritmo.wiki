@@ -22,7 +22,7 @@ Algoritmos de las vegas
 
 Probabilidad
 
-## Taller: Implementar 14/07/2025
+## Taller: Implementar 
 ```java
 public class CongruenciaLineal {
 
